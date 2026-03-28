@@ -1,6 +1,6 @@
 # 🎓 CampusHire — AI-Powered Campus Placement Portal
 
-A full-stack campus placement portal with AI-based resume shortlisting powered by Claude AI.
+A full-stack campus placement portal with intelligent AI-based resume shortlisting for students and recruiters.
 
 ---
 
@@ -18,7 +18,7 @@ placement-portal/
 │   │   ├── authController.js      ← Register / Login / Me
 │   │   ├── studentController.js   ← Profile CRUD + resume upload
 │   │   ├── jobController.js       ← Post jobs / Apply / Applications
-│   │   ├── aiController.js        ← 🔥 Claude AI shortlisting engine
+│   │   ├── aiController.js        ← AI shortlisting engine
 │   │   └── adminController.js     ← Dashboard stats / User management
 │   ├── routes/
 │   │   ├── auth.js
